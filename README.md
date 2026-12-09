@@ -54,7 +54,7 @@ The Windows Screensaver Control Panel preview uses a dedicated native Win32 chil
 
 ## Requirements
 
-- Windows 10 /11.
+- Windows 10 /11 (tested on)
 - .NET 8 SDK for building; Visual Studio is optional.
 - A graphics driver supporting the OpenGL rendering pipeline.
 
