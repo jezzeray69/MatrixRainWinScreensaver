@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>MatrixRainVB</RootNamespace>
+    <StartupObject>MatrixRainVB.Program</StartupObject>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationIcon>MatrixScreensaver_Icon_256px.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Shaders\*.glsl" LogicalName="Shaders.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Assets\*.rgba" LogicalName="Assets.%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="MatrixScreensaver_Icon_256px.ico" />
+  </ItemGroup>
+</Project>
