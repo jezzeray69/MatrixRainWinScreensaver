@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Assets/MatrixScreensaver_Icon.png"
+  <img src="MatrixScreensaver_Icon.png"
        width="128" alt="Matrix Rain Icon">
 </p>
 
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="Assets/Preview.webp"
+  <img src="Preview.webp"
        width="800" alt="Matrix Rain Screensaver Preview">
 </p>
 
