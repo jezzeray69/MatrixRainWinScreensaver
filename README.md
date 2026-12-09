@@ -1,4 +1,26 @@
-# Matrix Rain — Windows Screensaver
+<p align="center">
+  <img src="Assets/MatrixScreensaver_Icon.png"
+       width="128" alt="Matrix Rain Icon">
+</p>
+
+<h1 align="center">Matrix Rain Screensaver</h1>
+
+<p align="center">
+  A native, GPU-accelerated Matrix digital rain
+  screensaver for Windows, written in VB.NET and OpenGL.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/License-MIT-green">
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D4">
+  <img src="https://img.shields.io/badge/.NET-8.0-512BD4">
+  <img src="https://img.shields.io/badge/Rendering-OpenGL-5586A4">
+</p>
+
+<p align="center">
+  <img src="Assets/Preview.webp"
+       width="800" alt="Matrix Rain Screensaver Preview">
+</p>
 
 A native VB.NET / Windows Forms / WGL (OpenGL) port of [Rezmason's Matrix digital rain](https://github.com/Rezmason/matrix), adapted into a configurable Windows screensaver by **ill1ogik**.
 
