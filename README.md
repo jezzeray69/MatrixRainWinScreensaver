@@ -124,15 +124,14 @@ If the Windows miniature monitor remains blank, check `preview-error.log` and en
 
 - The five-level bloom pipeline and glyph atlas layout remain fixed implementation details.
 - Target FPS is not guaranteed and depends on hardware, rendering settings, and driver support.
-- `Preview.png` is a reference image from the original port's renderer, not a screenshot of the current settings dialog.
 - The source package includes previous VB.NET compilation fixes. The current combined revision has not been independently compiled or fully runtime-tested on Windows in the Linux authoring environment; preview embedding, monitor handling, and installation should be verified on the target system.
 
 ## Credits and license
 
-**Creator of the Windows screensaver port:** ill1ogik
+**Creator of the Windows VB.NET screensaver port:** ill1ogik
 
 **Original project:** [Rezmason/matrix](https://github.com/Rezmason/matrix)  
 **Original creator:** Rezmason  
 **Original copyright:** Copyright (c) 2018 Rezmason
 
-This project is distributed under the [MIT License](https://github.com/Rezmason/matrix/blob/master/LICENSE). The original copyright notice and license are preserved in `LICENSE.txt`.
+This project is distributed under the [MIT License](https://github.com/Rezmason/matrix/blob/master/LICENSE). The original copyright notice and license are preserved in `LICENSE`.
